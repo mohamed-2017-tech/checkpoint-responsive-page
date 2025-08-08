@@ -1,0 +1,14 @@
+.nav{
+    justify-content: end;
+}
+.flexdiv{
+display: flex;
+justify-content: center;
+
+}
+.shadowcard{
+    box-shadow: 5px 5px 5px 5px rgb(38, 33, 33);
+}
+.text{
+    color: aliceblue;
+}
